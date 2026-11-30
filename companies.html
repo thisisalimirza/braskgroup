@@ -4,24 +4,28 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Companies — Brask Group</title>
-<meta name="description" content="The companies of Brask Group: Rounds, Sitr, Byline Blogs, and Capital Alpha Fund.">
+<meta name="description" content="The companies owned and operated by Brask Group: Rounds, Sitr, Byline Blogs, and Capital Alpha Fund.">
 <link rel="canonical" href="https://www.braskgroup.com/companies.html">
-<meta name="theme-color" content="#F4F0E7">
+<meta name="theme-color" content="#FAFAF7">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Brask Group">
 <meta property="og:url" content="https://www.braskgroup.com/companies.html">
 <meta property="og:title" content="Companies — Brask Group">
-<meta property="og:description" content="Rounds, Sitr, Byline Blogs, and Capital Alpha Fund.">
+<meta property="og:description" content="The companies owned and operated by Brask Group: Rounds, Sitr, Byline Blogs, and Capital Alpha Fund.">
 <meta property="og:image" content="https://www.braskgroup.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Companies — Brask Group">
-<meta name="twitter:description" content="Rounds, Sitr, Byline Blogs, and Capital Alpha Fund.">
+<meta name="twitter:description" content="The companies owned and operated by Brask Group: Rounds, Sitr, Byline Blogs, and Capital Alpha Fund.">
 <meta name="twitter:image" content="https://www.braskgroup.com/assets/og.png">
 
 <link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" href="/assets/favicon-32.png" sizes="32x32">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+
+<link rel="preload" href="/assets/fonts/schibsted-grotesk-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts.css">
 <link rel="stylesheet" href="/assets/site.css">
 <script>
@@ -35,10 +39,10 @@
 
 <header class="mast">
   <div class="wrap mast-inner">
-    <a class="wordmark" href="/">Brask Group</a>
+    <a class="wordmark" href="/" aria-label="Brask Group, home"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="0" y="0" width="10.5" height="10.5" rx="1.5" fill="currentColor"/><rect x="13.5" y="0" width="10.5" height="10.5" rx="1.5" fill="currentColor" opacity=".28"/><rect x="0" y="13.5" width="10.5" height="10.5" rx="1.5" fill="currentColor" opacity=".28"/><rect x="13.5" y="13.5" width="10.5" height="10.5" rx="1.5" fill="currentColor"/></svg><span>Brask Group</span></a>
     <nav class="nav" aria-label="Primary">
-      <a href="/company.html">Company</a>
       <a href="/companies.html" aria-current="page">Companies</a>
+      <a href="/company.html">About</a>
       <a href="/contact.html">Contact</a>
     </nav>
   </div>
@@ -49,61 +53,104 @@
   <header class="page-head">
     <div class="wrap">
       <p class="kicker">Companies</p>
-      <h1>Four businesses.</h1>
-      <p class="lede">Each is owned by Brask Group and run on its own terms.</p>
+      <h1>A focused portfolio across healthcare, education, and technology.</h1>
+      <p class="lede">Every company below is owned by Brask Group and run as an independent business.</p>
     </div>
   </header>
 
-  <div class="wrap entries">
-
+  <div class="wrap" style="padding-bottom: clamp(64px, 9vw, 112px);">
     <article class="entry" id="rounds">
-      <div>
-        <h2><span class="num">I</span> Rounds</h2>
-        <p class="sector">Medical education</p>
-        <p>Rounds is a case a day for people studying medicine. A case opens as a short clinical encounter, then adds findings one at a time, so the work is the reasoning rather than a list of choices. The library holds more than four hundred cases across the major specialties, and a reader can keep a streak.</p>
-        <a class="out" href="https://getrounds.app">getrounds.app</a>
+      <div class="meta-col">
+        <span class="tag">Education &middot; Healthcare</span>
+        <h2>Rounds</h2>
+        <p class="one">A clinical reasoning game for medical students.</p>
+        <dl>
+          <div><dt>Product</dt><dd>iOS app</dd></div>
+          <div><dt>Website</dt><dd><a href="https://getrounds.app" rel="noopener">getrounds.app</a></dd></div>
+        </dl>
+      </div>
+      <div class="body">
+        <p>Rounds gives medical students one clinical case a day. A case opens as a short presentation and reveals findings one at a time, so the work is reasoning toward a diagnosis rather than recognizing an answer choice.</p>
+        <p>The library holds more than four hundred cases across the major specialties, with streaks and progress tracking so improvement is visible over weeks of rotations.</p>
+        <ul class="shots">
+          <li><img src="/assets/img/rounds/daily-case.webp" alt="A Rounds case with clinical clues, only the first unlocked" width="900" height="1956" loading="lazy"></li>
+          <li><img src="/assets/img/rounds/home.webp" alt="The Rounds home screen with the day's case" width="900" height="1956" loading="lazy"></li>
+          <li><img src="/assets/img/rounds/library.webp" alt="The Rounds case library, grouped by specialty" width="900" height="1956" loading="lazy"></li>
+          <li><img src="/assets/img/rounds/progress.webp" alt="Rounds progress, with streak and win rate" width="900" height="1956" loading="lazy"></li>
+        </ul>
       </div>
     </article>
 
     <article class="entry" id="sitr">
-      <div>
-        <h2><span class="num">II</span> Sitr</h2>
-        <p class="sector">Events</p>
-        <p>Sitr is a seating platform for events. An organizer sets the room, and guests choose their own seats from a link, without making an account. The guest list lives in the same place, along with registration when the event calls for it.</p>
-        <a class="out" href="https://www.usesitr.com">usesitr.com</a>
+      <div class="meta-col">
+        <span class="tag">Technology</span>
+        <h2>Sitr</h2>
+        <p class="one">Seating and guest management for events.</p>
+        <dl>
+          <div><dt>Product</dt><dd>Web app</dd></div>
+          <div><dt>Website</dt><dd><a href="https://www.usesitr.com" rel="noopener">usesitr.com</a></dd></div>
+        </dl>
+      </div>
+      <div class="body">
+        <p>An organizer sets up the room, and guests choose their own seats from a shared link without creating an account. The guest list, seating, and registration live in one place.</p>
+        <div class="visual"><img src="/assets/img/ventures/sitr.svg" alt="A seating chart with assigned and open seats" width="800" height="600" loading="lazy"></div>
       </div>
     </article>
 
     <article class="entry" id="byline">
-      <div>
-        <h2><span class="num">III</span> Byline Blogs</h2>
-        <p class="sector">Healthcare marketing</p>
-        <p>Byline Blogs prepares articles for publication on the web. A piece moves through a fixed sequence: a plan, research, a draft, a pass for search, a revision, and a final reading for voice. The result is a finished article, ready to publish.</p>
-        <a class="out" href="https://bylineblogs.com">bylineblogs.com</a>
+      <div class="meta-col">
+        <span class="tag">Healthcare</span>
+        <h2>Byline Blogs</h2>
+        <p class="one">Content for healthcare organizations.</p>
+        <dl>
+          <div><dt>Service</dt><dd>Content production</dd></div>
+          <div><dt>Website</dt><dd><a href="https://bylineblogs.com" rel="noopener">bylineblogs.com</a></dd></div>
+        </dl>
+      </div>
+      <div class="body">
+        <p>Byline Blogs produces articles ready for publication. Each piece moves through a fixed sequence: a plan, research, a draft, a search pass, a revision, and a final read for voice.</p>
+        <div class="visual"><img src="/assets/img/ventures/byline-blogs.svg" alt="A document moving through an editorial process" width="800" height="600" loading="lazy"></div>
       </div>
     </article>
 
     <article class="entry" id="capital-alpha">
-      <div>
-        <h2><span class="num">IV</span> Capital Alpha Fund</h2>
-        <p class="sector">Investments</p>
-        <p>Capital Alpha Fund is a Brask Group holding in investments.</p>
+      <div class="meta-col">
+        <span class="tag">Investments</span>
+        <h2>Capital Alpha Fund</h2>
+      </div>
+      <div class="body">
+        <p>Capital Alpha Fund is the investment holding of Brask Group. It is private and does not accept outside capital through this site.</p>
       </div>
     </article>
-
   </div>
+
+  <section class="band" aria-labelledby="talk">
+    <div class="wrap">
+      <p class="kicker">Contact</p>
+      <h2 id="talk">For partnerships, press, or questions about our companies.</h2>
+      <p>We read everything that comes in and reply to anything that calls for it.</p>
+      <div class="actions">
+        <a class="btn" href="mailto:ali@braskgroup.com">ali@braskgroup.com</a>
+        <a class="btn ghost" href="/contact.html">Contact details <span class="arr" aria-hidden="true">&rarr;</span></a>
+      </div>
+    </div>
+  </section>
 
 </main>
 
 <footer class="colophon">
   <div class="wrap colophon-inner">
-    <a class="wordmark" href="/">Brask Group</a>
-    <p class="colophon-place">Brask Group LLC · Hartford, Connecticut</p>
-    <nav aria-label="Legal">
+    <div>
+      <a class="wordmark" href="/"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="0" y="0" width="10.5" height="10.5" rx="1.5" fill="currentColor"/><rect x="13.5" y="0" width="10.5" height="10.5" rx="1.5" fill="currentColor" opacity=".28"/><rect x="0" y="13.5" width="10.5" height="10.5" rx="1.5" fill="currentColor" opacity=".28"/><rect x="13.5" y="13.5" width="10.5" height="10.5" rx="1.5" fill="currentColor"/></svg><span>Brask Group</span></a>
+      <p class="colophon-place">Brask Group LLC &middot; Hartford, Connecticut</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="/companies.html">Companies</a>
+      <a href="/company.html">About</a>
+      <a href="/contact.html">Contact</a>
       <a href="/privacy-policy.html">Privacy</a>
       <a href="/terms-of-service.html">Terms</a>
-      <a href="mailto:ali@braskgroup.com">ali@braskgroup.com</a>
-      <span>&copy; 2026</span>
+      <span>&copy; 2026 Brask Group LLC</span>
     </nav>
   </div>
 </footer>

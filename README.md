@@ -8,7 +8,7 @@ Vercel serves it. `braskgroup.com` redirects to `www.braskgroup.com`.
 | Path | What it is |
 | --- | --- |
 | `index.html` | First impression: the statement, the practice, a register of the companies |
-| `company.html` | Who the company is, the principles, and the particulars |
+| `company.html` | About: structure, particulars, and principles |
 | `companies.html` | The four holdings, each on its own terms |
 | `contact.html` | Correspondence |
 | `founders.html` | Redirects to `company.html`. Also redirected in `vercel.json` |
@@ -20,14 +20,14 @@ Vercel serves it. `braskgroup.com` redirects to `www.braskgroup.com`.
 
 ## Design
 
-Ivory paper, near-black ink, one deep green used for small labels. Hairline rules.
-Cormorant Garamond for the wordmark and headings. EB Garamond for text.
+Near-white paper, near-black ink, one deep blue used only for small accents. Hairline rules, a dark contact band and footer.
+Schibsted Grotesk for everything; IBM Plex Mono for small uppercase labels.
 Both are self-hosted under `assets/fonts/` and licensed under the SIL Open Font License.
 
-The wordmark is type, not a picture. Older logo files remain in the repo and are not used.
+The mark is a 2×2 grid of squares (inline SVG in the header and footer, `assets/favicon.svg`).
+The share image `assets/og.png` is rendered from `assets/og-card.html`.
 
-The photograph on the front page is a colonnade, Pexels photo 12695669, cropped and toned. The Pexels license allows that use without attribution.
-
+Positioning: a private holding company that builds and operates companies in healthcare, education, and technology.
 Holdings are Rounds, Sitr, Byline Blogs, and Capital Alpha Fund. Capital Alpha Fund is a name only: no link, no claims.
 
 ## Local preview
