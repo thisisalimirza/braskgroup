@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    {
+      "source": "/founders.html",
+      "destination": "/company.html",
+      "permanent": true
+    },
+    {
+      "source": "/founders",
+      "destination": "/company.html",
+      "permanent": true
+    }
+  ]
+}
